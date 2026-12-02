@@ -59,7 +59,7 @@ Add meta-data to the app's AndroidManifest.xml file under the application tag.
 
 ### Minimum Requirements
 
-iOS deployment target: 12.0
+iOS deployment target: 15.0
 
 Provide your application id in your app info.plist file.
 

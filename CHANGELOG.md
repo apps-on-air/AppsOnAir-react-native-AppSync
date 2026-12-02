@@ -1,3 +1,7 @@
+## 1.1.1
+
+- Update native Android dependency to 1.3.0 (forced update and maintenance screens can no longer be bypassed by reopening the app from the launcher or a notification)
+
 ## 1.1.0
 
 - Update native iOS dependency to 1.4.0 (iOS 27 / Xcode 27 support, UIScene-based window resolution)
